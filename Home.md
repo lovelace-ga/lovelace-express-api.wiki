@@ -8,10 +8,10 @@ project planning links
 [dashboard](https://wireframe.cc/PDxeAB)  
 [site view](https://wireframe.cc/M976ao)  
 
-*[Lovelace github organization](https://github.com/lovelace-ga)
+* [Lovelace github organization](https://github.com/lovelace-ga)
 
-*[front end deployed site](https://lovelace-ga.github.io/lovelace-client/)
-*[front end repo](https://github.com/lovelace-ga/lovelace-client)
+* [front end deployed site](https://lovelace-ga.github.io/lovelace-client/)
+* [front end repo](https://github.com/lovelace-ga/lovelace-client)
 
-*[back end deployed site](https://glacial-mountain-67409.herokuapp.com/)
-*[back end repo](https://github.com/lovelace-ga/lovelace-express-api)
+* [back end deployed site](https://glacial-mountain-67409.herokuapp.com/)
+* [back end repo](https://github.com/lovelace-ga/lovelace-express-api)
